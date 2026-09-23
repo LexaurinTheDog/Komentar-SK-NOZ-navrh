@@ -31,7 +31,7 @@ Komentár pokrýva návrh v celom rozsahu **§ 1 – § 2145 (2145 paragrafov), 
 
 ## Metóda
 
-Doslovné znenie citované presne podľa zdrojového dokumentu MS SR bez skracovania a elíps (odstránené sú len technické artefakty PDF — zvyšky vodoznaku „DRAFT“, čísla strán a hlavičky; tlačová chyba v číslovaní, keď je § 1527 v návrhu vytlačený ako druhý „§ 1517“, je v komentári opravená a označená); výklad vecný, s upozornením na charakter textu ako návrhu.
+Doslovné znenie citované presne podľa zdrojového dokumentu MS SR bez skracovania a elíps (odstránené sú len technické artefakty PDF — zvyšky vodoznaku „DRAFT“, čísla strán a hlavičky; tlačová chyba v číslovaní, keď je § 1527 v návrhu vytlačený ako druhý „§ 1517“, je v komentári opravená a označená; rovnako § 1703, vytlačený ako „§ 17035“). Niektoré zjavné preklepy návrhu (napr. „hladí“ namiesto „hľadí“) sú v citáciách opravené; nedoplnené odkazy návrhu („§ ...“, „do ....“) sú ponechané doslovne a vo výklade na ne upozorňujeme; výklad vecný, s upozornením na charakter textu ako návrhu.
 
 ## Licencia
 
