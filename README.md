@@ -1,5 +1,7 @@
 # Komentár k NÁVRHU nového Občianskeho zákonníka Slovenskej republiky
 
+> **Upozornenie (stav k 22. 12. 2026):** Návrh bol medzičasom prijatý a vyhlásený ako zákon č. 260/2026 Z. z. Občiansky zákonník (z 1. októbra 2026), ktorý nadobúda účinnosť 1. júla 2027 (§ 1920) a v § 1919 zrušuje okrem iného zákon č. 40/1964 Zb. Občiansky zákonník. Schválené znenie sa od návrhu, ktorý vykladá tento komentár, líši – okrem iného číslovaním (čl. 1 – 12 a § 1 – § 1920) a rozsahom zrušovacích ustanovení (zákon č. 36/2005 Z. z. o rodine schválený zákon nezrušuje). Výklad schváleného znenia obsahuje komentár [Komentar-SK-OZ-260-2026](https://github.com/LexaurinTheDog/Komentar-SK-OZ-260-2026); údaje o stave legislatívneho procesu uvedené nižšie sú historické.
+
 > ## ⚠️ POZOR: NÁVRH ZÁKONA — NIE PLATNÉ PRÁVO
 >
 > Tento komentár sa týka **návrhu** rekodifikácie slovenského súkromného práva, ktorý **zatiaľ nebol schválený ani vyhlásený v Zbierke zákonov**. Platným Občianskym zákonníkom zostáva zákon č. 40/1964 Zb. (samostatný komentár: [Komentar-SK-OZ-40-1964](https://github.com/LexaurinTheDog/Komentar-SK-OZ-40-1964)).
